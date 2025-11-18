@@ -1,0 +1,43 @@
+.address{
+    display: flex;
+    justify-content: center;
+}
+.address h3{
+    margin: 10px;
+}
+.time{
+    margin-left: 100px;
+}
+
+.image{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.image h2 img{
+    transform: scale(2);
+}
+
+.table{
+    display: flex;
+    justify-content: center;
+    
+}
+table thead, tr{
+    height: 60px; 
+   
+    
+}
+th, td{
+    border-radius: 5px ;
+    border: 0px;
+    color: white;
+    margin: 5px 10px;
+    text-align: center;
+    background-color: brown;
+}
+th{
+    padding: 10px;
+}
+
